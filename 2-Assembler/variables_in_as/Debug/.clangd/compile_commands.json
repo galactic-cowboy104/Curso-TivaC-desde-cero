@@ -1,0 +1,17 @@
+[
+   {
+      "directory" : "C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as\" -I\"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-arm_18.12.2.LTS/include\" -Dccs=\"ccs\" -DPART_TM4C1294NCPDT -xc",
+      "file"      : "C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as/tm4c1294ncpdt_startup_ccs.c"
+   },
+   {
+      "directory" : "C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as\" -I\"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-arm_18.12.2.LTS/include\" -Dccs=\"ccs\" -DPART_TM4C1294NCPDT",
+      "file"      : "C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as/function.s"
+   },
+   {
+      "directory" : "C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as\" -I\"C:/ti/ccs2030/ccs/tools/compiler/ti-cgt-arm_18.12.2.LTS/include\" -Dccs=\"ccs\" -DPART_TM4C1294NCPDT -xc",
+      "file"      : "C:/ti/ccs2030/ccs/eclipse/workspace/variables_in_as/main.c"
+   }
+]
